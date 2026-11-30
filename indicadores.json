@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "26/11/2026 16:50",
+  "atualizado_em": "30/11/2026 16:39",
   "criterio": "Projetado = talhão com pelo menos 20 m de linha da Solinftec",
   "lista_unidades": [
     "CLEMENTINA",
@@ -26,13 +26,13 @@
       "unidade": "QUEIROZ",
       "area": 1707.63,
       "talhoes": 35,
-      "talhoes_projetados": 25,
+      "talhoes_projetados": 26,
       "status": {
-        "PROJETADO": 866.96,
-        "SEM PROJETO": 840.67
+        "PROJETADO": 923.78,
+        "SEM PROJETO": 783.85
       },
-      "linhas_km": 97.32,
-      "tub_km": 15.72
+      "linhas_km": 107.41,
+      "tub_km": 17.91
     },
     {
       "cod": "200506",
