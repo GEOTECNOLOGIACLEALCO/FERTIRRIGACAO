@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/11/2026 16:47",
+  "atualizado_em": "04/12/2026 10:28",
   "criterio": "Projetado = talhão com pelo menos 20 m de linha da Solinftec",
   "lista_unidades": [
     "CLEMENTINA",
@@ -141,7 +141,7 @@
       "status": {
         "PROJETADO": 438.45
       },
-      "linhas_km": 54.03,
+      "linhas_km": 53.8,
       "tub_km": 10.07
     },
     {
